@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ProMarket — Игровой Маркетплейс</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="logo">PRO<span>MARKET</span></div>
+        <div class="search-container">
+            <input type="text" id="searchInput" placeholder="Поиск скинов, валюты, аккаунтов...">
+        </div>
+        <div class="nav-controls">
+            <button class="cart-btn">🛒 <span id="cartCount">0</span></button>
+            <button class="btn-primary" onclick="openModal()">+ Продать</button>
+        </div>
+    </nav>
+
+    <div class="container">
+        <aside class="sidebar">
+            <div class="category-item active">🔥 Тренды</div>
+            <div class="category-item">🎯 Brawl Stars</div>
+            <div class="category-item">⛏️ Minecraft</div>
+            <div class="category-item">🔫 Standoff 2</div>
+            <div class="category-item">🧊 Roblox</div>
+        </aside>
+
+        <main class="content">
+            <div class="banner">
+                <h1>Лучшие цены на игровую валюту</h1>
+                <p>Безопасные сделки с гарантией возврата</p>
+            </div>
+            
+            <div class="products-grid" id="productsGrid">
+                </div>
+        </main>
+    </div>
+
+    <div id="modal" class="modal">
+        <div class="modal-content">
+            <h2>Выставить товар</h2>
+            <input type="text" id="pName" placeholder="Название товара">
+            <input type="number" id="pPrice" placeholder="Цена (₽)">
+            <button onclick="addNewProduct()" class="btn-success">Опубликовать</button>
+            <button onclick="closeModal()" class="btn-secondary">Отмена</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
